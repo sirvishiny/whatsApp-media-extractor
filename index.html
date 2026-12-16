@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="application-version" content="1.4.0">
+    <meta name="application-version" content="1.4.1">
     <meta name="description" content="Extract photos, videos, audio, documents and messages from a WhatsApp ZIP file." data-i18n-content="description">
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src blob:; media-src blob:; base-uri 'none'; form-action 'none'">
     <title>WhatsApp Media Extractor</title>
@@ -974,11 +974,13 @@ https://github.com/nodeca/pako/blob/main/LICENSE
             margin-inline-start: auto;
         }
 
-        .language-picker { position: relative; flex: none; }
+        .language-picker { position: relative; flex: none; inline-size: 9rem; }
         .language-trigger {
-            display: inline-flex;
+            display: flex;
             align-items: center;
-            gap: .45rem;
+            justify-content: space-between;
+            inline-size: 100%;
+            gap: .35rem;
             min-height: 2.35rem;
             padding: .38rem .6rem;
             border: 1px solid var(--line);
@@ -999,7 +1001,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
             z-index: 20;
             inset-inline-end: 0;
             top: calc(100% + .4rem);
-            width: min(13.5rem, calc(100vw - 2rem));
+            inline-size: 100%;
             max-height: calc(100dvh - 4.7rem);
             overflow: auto;
             padding: .3rem;
@@ -1031,8 +1033,13 @@ https://github.com/nodeca/pako/blob/main/LICENSE
 
         @media (max-width: 640px) {
             .site-header { gap: .5rem; }
-            .site-header .brand { gap: .35rem; font-size: .96rem; }
-            .language-current { display: none; }
+            .site-header .brand { flex: 1 1 9rem; min-width: 0; gap: .35rem; font-size: .96rem; }
+            .language-picker { inline-size: 7.6rem; }
+            .language-trigger, .language-option { font-size: .86rem; }
+            .language-trigger .icon { width: 1em; }
+            .language-trigger .language-chevron { width: .75em; }
+            .language-menu { padding: .2rem; }
+            .language-option { padding-inline: .35rem; }
             .header-actions:has(#btnDownloadZip:not(.hidden)) { flex-wrap: wrap; justify-content: flex-end; max-width: 100%; }
             .header-actions #btnDownloadZip { white-space: normal; }
         }
@@ -1046,7 +1053,8 @@ https://github.com/nodeca/pako/blob/main/LICENSE
         @media (max-width: 385px) {
             .site-header .brand { font-size: .85rem; gap: .3rem; }
             body:has(#importView:not(.hidden)) .site-header .brand-icon { width: 1.9rem; }
-            .language-trigger { padding-inline: .45rem; }
+            .language-picker { inline-size: 6.5rem; }
+            .language-trigger { padding-inline: .38rem; }
             .language-trigger .language-chevron { display: none; }
         }
 
@@ -1087,7 +1095,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
         <div class="brand">
             <span class="brand-icon"><svg class="icon" aria-hidden="true"><use href="#i-zip"/></svg></span>
             <span>WhatsApp Media Extractor</span>
-            <span class="version">v1.4</span>
+            <span class="version">v1.4.1</span>
         </div>
         <div class="header-actions">
             <button id="btnDownloadZip" class="btn-primary hidden">
