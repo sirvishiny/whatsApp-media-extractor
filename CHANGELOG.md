@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1
+
+- Matched the language menu width to its button on desktop and mobile.
+
 ## 1.4.0
 
 - Added a language picker for English, Català, Español, Français, Deutsch, Italiano and Português. English is the default.
