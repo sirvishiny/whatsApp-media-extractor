@@ -1,0 +1,47 @@
+# WhatsApp Media Extractor
+
+Open a WhatsApp chat export and save its photos, videos, audio files, chat text and documents. The app runs in your browser and processes ZIP files locally.
+
+## Download and run
+
+1. Open the [latest release](https://github.com/sirvishiny/whatsApp-media-extractor/releases/latest) and download the standalone HTML file from **Assets**.
+2. Open the HTML file directly in a modern browser.
+3. Export a chat from WhatsApp with media included. Click **Select ZIP** or drag the exported ZIP into the app.
+
+You can also download or clone the repository and open `index.html`. The app needs no installation, build step or server.
+
+## Using the app
+
+- Filter by category, search by filename or extension and sort by name or size. Click a photo to enlarge it, use the arrow keys to browse and press **Esc** to close the viewer.
+- To download files individually, use the download button on their cards. Select individual files or use **Select results**, then choose **Download selected (.zip)**. Your selection stays in place when you change the filter, search or sort order.
+- Use the download button in the header to export the entire active category. With **All** selected, it exports all files still in the gallery, even when a search is active. To export only the search results, select them and use **Download selected (.zip)**.
+- The trash icon on a card removes that file from the gallery and future downloads. Open **Trash** after **Documents** to restore individual files or all of them. A restored file returns to its original position in ZIP order and regains its previous selection mark.
+- Progress indicators show how many supported files have been processed during import and how far the app has progressed while preparing a download.
+
+## Interface languages
+
+English is the default. Choose **English**, **Català**, **Español**, **Français**, **Deutsch**, **Italiano** or **Português** from the globe menu in the top-right corner. The interface updates immediately and remembers your preference when browser storage is available. The language setting leaves filenames and chat contents intact.
+
+## Supported files
+
+| Category | Extensions | Folder in grouped downloads |
+| --- | --- | --- |
+| Photos | JPG, JPEG, PNG, WebP, GIF | `whatsapp_fotos/` |
+| Videos | MP4, MOV, 3GP, AVI, M4V | `whatsapp_videos/` |
+| Audio | OPUS, MP3, OGG, WAV, M4A, AAC | `whatsapp_audios/` |
+| Chat text | TXT | `whatsapp_chat_texto/` |
+| Documents | PDF, DOC, DOCX, XLS, XLSX, PPT, PPTX | `whatsapp_documentos/` |
+
+Single-category ZIPs place files at the archive root. The app adds suffixes to duplicate filenames to preserve every file. Your browser determines which audio and video codecs it can preview.
+
+## Privacy and limitations
+
+The standalone app works offline. It processes ZIP files on your device without uploading them, collecting data or editing the original archive. Selections and trash contents stay in memory until you reload or successfully open another ZIP. Password-protected and split archives are unsupported, and large archives require enough available memory.
+
+## Project files
+
+- `index.html` contains the complete standalone app, including JSZip and the Plus Jakarta Sans font.
+- [CHANGELOG.md](CHANGELOG.md) covers the version history.
+- [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) lists the bundled dependencies and their licenses.
+
+WhatsApp Media Extractor is an independent tool and is not affiliated with WhatsApp or Meta.
