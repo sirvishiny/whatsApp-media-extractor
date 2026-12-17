@@ -1,26 +1,24 @@
 # WhatsApp Media Extractor
 
-A standalone browser app that extracts photos, videos, audio, documents, and chat text from WhatsApp exports, right on your device.
+Extract photos, videos, audio, documents, and chat text from WhatsApp exports. Open a single HTML file and process everything locally in your browser.
 
 [![Latest release](https://img.shields.io/github/v/release/sirvishiny/whatsApp-media-extractor?label=release&color=18796b)](https://github.com/sirvishiny/whatsApp-media-extractor/releases/latest)
-[![Standalone HTML](https://img.shields.io/badge/app-standalone%20HTML-345b87)](#download-and-run)
+[![Standalone HTML](https://img.shields.io/badge/app-standalone%20HTML-345b87)](#quick-start)
 [![Offline processing](https://img.shields.io/badge/processing-offline-18796b)](#privacy-and-limitations)
 [![7 interface languages](https://img.shields.io/badge/languages-7-6750a4)](#interface-languages)
 [![License: MIT](https://img.shields.io/badge/license-MIT-18796b)](LICENSE)
 
-**[Download the latest release](https://github.com/sirvishiny/whatsApp-media-extractor/releases/latest)** · **3 total downloads**
+**[Download the latest release](https://github.com/sirvishiny/whatsApp-media-extractor/releases/latest)** · **5 total downloads**
 
-Open the HTML file in your browser. Works offline.
+## Quick start
+
+1. Download the standalone HTML file from **Assets** in the [latest release](https://github.com/sirvishiny/whatsApp-media-extractor/releases/latest).
+2. Open the HTML file in your browser.
+3. Export a chat from WhatsApp with media included, then drag the ZIP into the app or click **Select ZIP**.
+
+To run it from the repository, open `index.html`. The app needs no installation, build step or server.
 
 ![WhatsApp Media Extractor start screen showing the ZIP upload area and language selector](assets/wme.webp)
-
-## Download and run
-
-1. Open the [latest release](https://github.com/sirvishiny/whatsApp-media-extractor/releases/latest) and download the standalone HTML file from **Assets**.
-2. Open the HTML file directly in a modern browser.
-3. Export a chat from WhatsApp with media included. Click **Select ZIP** or drag the exported ZIP into the app.
-
-You can also download or clone the repository and open `index.html`. The app needs no installation, build step or server.
 
 ## Using the app
 
