@@ -6,6 +6,7 @@ A standalone browser app that extracts photos, videos, audio, documents, and cha
 [![Standalone HTML](https://img.shields.io/badge/app-standalone%20HTML-345b87)](#download-and-run)
 [![Offline processing](https://img.shields.io/badge/processing-offline-18796b)](#privacy-and-limitations)
 [![7 interface languages](https://img.shields.io/badge/languages-7-6750a4)](#interface-languages)
+[![License: MIT](https://img.shields.io/badge/license-MIT-18796b)](LICENSE)
 
 **[Download the latest release](https://github.com/sirvishiny/whatsApp-media-extractor/releases/latest)** · **3 total downloads**
 
