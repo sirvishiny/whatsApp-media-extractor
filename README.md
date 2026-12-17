@@ -7,8 +7,9 @@ Extract photos, videos, audio, documents, and chat text from WhatsApp exports. O
 [![Offline processing](https://img.shields.io/badge/processing-offline-18796b)](#privacy-and-limitations)
 [![7 interface languages](https://img.shields.io/badge/languages-7-6750a4)](#interface-languages)
 [![License: MIT](https://img.shields.io/badge/license-MIT-18796b)](LICENSE)
+![Total release downloads](https://img.shields.io/github/downloads/sirvishiny/whatsApp-media-extractor/total?label=downloads&color=18796b)
 
-**[Download the latest release](https://github.com/sirvishiny/whatsApp-media-extractor/releases/latest)** · **5 total downloads**
+**[Download the latest release](https://github.com/sirvishiny/whatsApp-media-extractor/releases/latest)**
 
 ## Quick start
 
