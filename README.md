@@ -2,7 +2,7 @@
 
 Open a WhatsApp chat export and save its photos, videos, audio files, chat text and documents. The app runs in your browser and processes ZIP files locally.
 
-**[Download the latest release](https://github.com/sirvishiny/whatsApp-media-extractor/releases/latest)** · **[3 total downloads](https://github.com/sirvishiny/whatsApp-media-extractor/releases)**
+**[Download the latest release](https://github.com/sirvishiny/whatsApp-media-extractor/releases/latest)** · **3 total downloads**
 
 Open the HTML file in your browser. Works offline.
 
