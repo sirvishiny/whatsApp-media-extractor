@@ -58,3 +58,11 @@ The standalone app works offline. It processes ZIP files on your device without 
 - [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) lists the bundled dependencies and their licenses.
 
 WhatsApp Media Extractor is an independent tool and is not affiliated with WhatsApp or Meta.
+
+## License
+
+WhatsApp Media Extractor is free and open-source software released under the [MIT License](LICENSE).
+
+Copyright © 2026 SiRviShiny.
+
+Bundled dependencies retain their own licenses. See [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) for details.
