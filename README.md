@@ -1,6 +1,11 @@
 # WhatsApp Media Extractor
 
-Open a WhatsApp chat export and save its photos, videos, audio files, chat text and documents. The app runs in your browser and processes ZIP files locally.
+A standalone browser app that extracts photos, videos, audio, documents, and chat text from WhatsApp exports, right on your device.
+
+[![Latest release](https://img.shields.io/github/v/release/sirvishiny/whatsApp-media-extractor?label=release&color=18796b)](https://github.com/sirvishiny/whatsApp-media-extractor/releases/latest)
+[![Standalone HTML](https://img.shields.io/badge/app-standalone%20HTML-345b87)](#download-and-run)
+[![Offline processing](https://img.shields.io/badge/processing-offline-18796b)](#privacy-and-limitations)
+[![7 interface languages](https://img.shields.io/badge/languages-7-6750a4)](#interface-languages)
 
 **[Download the latest release](https://github.com/sirvishiny/whatsApp-media-extractor/releases/latest)** · **3 total downloads**
 
