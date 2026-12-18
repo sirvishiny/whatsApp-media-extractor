@@ -64,4 +64,4 @@ WhatsApp Media Extractor is free and open-source software released under the [MI
 
 Copyright © 2026 SiRviShiny.
 
-Bundled dependencies retain their own licenses. See [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) for details.
+Bundled dependencies retain their own licenses. See [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) for details..
