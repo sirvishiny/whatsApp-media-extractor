@@ -1,5 +1,74 @@
 # Changelog
 
+## 1.9.2
+
+- Renamed the app to **WhatsApp Media Extractor & Analyzer** in the interface and generated reports.
+
+## 1.9.1
+
+- Export conversations directly from Text files in the standard format.
+- List participants and phone numbers recorded in the sender field in the technical report and manifest.
+
+## 1.9.0
+
+- Moved technical reporting from Classic export to a **Technical report** button beside **Analysis** in **Read chat**.
+- Added a ZIP containing the technical PDF and a JSON manifest with SHA-256 file inventory, original message line references, attachment resolution status, and textual technical references.
+
+## 1.8.1
+
+- Removed the export preview from Classic and Editorial album.
+- Classic now always includes a separate landscape A4 technical PDF with source and integrity details, a timeline, and an attachment register.
+
+## 1.8.0
+
+- Added Classic and Editorial album export designs in **Text files**.
+- Added an optional technical HTML report to Classic with SHA-256 hashes, source line references, original timestamps and an attachment register.
+- Added a print preview, a light HTML print stylesheet and a selectable-text A4 PDF for Editorial album.
+
+## 1.7.2
+
+- Hide **Download all (.zip)** in **Read chat**, including its Analysis view. Chat exports remain available through **Export HTML, TXT and PDF**.
+
+## 1.7.1
+
+- Added complete chat export from **Text files**. Each transcript is exported in HTML, PDF and TXT with the export header and available photos in HTML and PDF.
+
+## 1.7.0
+
+- Added a paginated PDF to chat exports and optional inline photos in standalone HTML and PDF.
+- Added an export header with the chat title, app version, date, scope, message count when available, and project URL.
+
+## 1.6.2
+
+- Show matching messages and their attachments inside Analysis. Enlarge photos, play supported audio and video, and download documents from the result.
+
+## 1.6.1
+
+- Redesigned the analysis dashboard with grouped date controls, summary counts, clearer comparison cards, activity bars, and a full-width heat map with a color legend.
+
+## 1.6.0
+
+- Added local chat analysis with activity peaks, week and month comparisons, participation, frequent words and emojis, and attachment activity.
+- Added shared date filters, an interactive weekday and hour heat map, and message navigation that preserves the analysis view.
+
+## 1.5.2
+
+- Added a single chat export menu for the full conversation, search results and bookmarked messages. Each option downloads a ZIP containing matching HTML and TXT files.
+
+## 1.5.1
+
+- Redesigned **Read chat** with a conversation timeline, a search results sidebar and message bookmarks.
+- Added participant filtering, highlighted matches, date jumps and navigation from search results to the surrounding messages.
+- Added offline HTML exports for the full transcript and search results. The exported HTML includes attachment references as text.
+- Centered the category toolbar and made **Text files** use the same TXT cards as **All**.
+
+## 1.5.0
+
+- Added **Read chat** to the existing file toolbar. Renamed **Chat text** to **Text files** and moved it after **Documents**.
+- Open WhatsApp ZIP exports or standalone TXT files. Browse messages with their original order, sender, dates and times, and search or filter by date.
+- Preview matched photos, audio and videos inline and download attachments. Unavailable attachments are identified and unrecognized transcripts remain readable as plain text.
+- Added the chat reader to all seven interface languages and refreshed the README screenshots.
+
 ## 1.4.1
 
 - Matched the language menu width to its button on desktop and mobile.
