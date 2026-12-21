@@ -36,7 +36,7 @@ From **Text files**, use a card’s download button to export the complete conve
 
 After opening a ZIP, select **Read chat** in the file toolbar, after **Text files**. Opening a standalone TXT brings you directly to the reader.
 
-![Chat reader showing a sample conversation beside search results and bookmarks](assets/chat-viewer.webp)
+![Chat reader showing text messages and an inline image beside search results](assets/chat-viewer-inline-image.webp)
 
 - Use **Conversation** to switch between TXT files when the ZIP contains more than one. Search by message, filename or sender, narrow the results by participant, or jump to the first message on a date.
 - Choose **Go to message** from a search result to read it alongside the surrounding conversation. Matching text is highlighted. Use the star by a message to save it to **Bookmarks** for the current archive session.
